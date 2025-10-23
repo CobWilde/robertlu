@@ -1,18 +1,33 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Robert Lu — Art</title>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <header><h1>Robert Lu</h1></header>
-  <main id="gallery" class="grid">
-    <!-- example images -->
-    <a class="card" href="assets/images/art1.jpg"><img src="assets/images/art1.jpg" alt="Artwork 1"><p>Title — £Price</p></a>
-    <a class="card" href="assets/images/art2.jpg"><img src="assets/images/art2.jpg" alt="Artwork 2"><p>Title — £Price</p></a>
+  <header class="site-header">
+    <div class="wrap"><h1>Robert Lu</h1><p class="tag">Original artworks for sale</p></div>
+  </header>
+
+  <main class="wrap">
+    <section id="gallery" class="grid">
+      <article class="card">
+        <img src="assets/images/art1.jpg" alt="Artwork 1">
+        <h2>Artwork 1</h2>
+        <p class="price">£250</p>
+      </article>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Contact: <a href="mailto:contact@robertlu.co.uk">contact@robertlu.co.uk</a></p>
+      <p class="small">© Robert Lu</p>
+    </div>
+  </footer>
+
   <script src="assets/js/app.js"></script>
 </body>
 </html>
